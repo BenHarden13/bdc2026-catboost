@@ -4,7 +4,7 @@
 
 - 评分口径：`R = Σ 0.2 × (open_T+5 − open_T+1) / open_T+1`
 - 输出：`result.csv`（`stock_id, weight` 两列，5 行，权重各 0.2）
-- 模型：**M3_CATBOOST_YETIRANK**（单独 CatBoost，不含 D4/Transformer 融合）
+- 模型：**M3_CATBOOST_YETIRANK**（纯 CatBoost 排序模型）
 
 > 🌐 English version: [README_EN.md](README_EN.md)
 

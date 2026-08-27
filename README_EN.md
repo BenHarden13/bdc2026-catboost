@@ -4,7 +4,7 @@ A self-contained mini project that selects the **Top-5 HS300 stocks** most likel
 
 - Scoring: `R = Σ 0.2 × (open_T+5 − open_T+1) / open_T+1`
 - Output: `result.csv` (`stock_id, weight`, 5 rows, weight 0.2 each)
-- Model: **M3_CATBOOST_YETIRANK** (pure CatBoost, no D4 / Transformer fusion)
+- Model: **M3_CATBOOST_YETIRANK** (pure CatBoost ranking model)
 
 ---
 
