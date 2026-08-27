@@ -1,0 +1,29 @@
+{
+ "prediction_date_T": "2026-03-13",
+ "candidates": 10,
+ "model": "M3_CATBOOST_YETIRANK",
+ "model_path": "models\\primary_model.cbm",
+ "top": [
+  {
+   "stock_id": "600000",
+   "weight": 0.2
+  },
+  {
+   "stock_id": "601318",
+   "weight": 0.2
+  },
+  {
+   "stock_id": "000651",
+   "weight": 0.2
+  },
+  {
+   "stock_id": "601398",
+   "weight": 0.2
+  },
+  {
+   "stock_id": "600519",
+   "weight": 0.2
+  }
+ ],
+ "elapsed_seconds": 0.6407747268676758
+}
